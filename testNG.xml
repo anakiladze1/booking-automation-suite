@@ -1,0 +1,22 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" parallel="tests" thread-count="2">
+
+
+    <test name="UI Responsiveness - Chrome">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="UIResponsivenessTest"/>
+            <class name="CoreFunctionalityTests"/>
+            <class name="DataDrivenTest"/>
+        </classes>
+    </test>
+
+
+    <test name="UI Responsiveness - WebKit">
+        <parameter name="browser" value="webkit"/>
+        <classes>
+            <class name="UIResponsivenessTest"/>
+        </classes>
+    </test>
+
+</suite>
